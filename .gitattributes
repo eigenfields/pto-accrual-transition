@@ -1,0 +1,10 @@
+# Binary deliverables: never let git touch their bytes.
+*.xlsx binary
+*.pdf binary
+*.png binary
+
+# Text is LF in the repository.
+*.md text eol=lf
+LICENSE text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
